@@ -1,0 +1,6 @@
+{
+  "name": "PathFinder — Student Career Companion",
+  "description": "Personal AI career companion and voice-guided progress dashboard for Class 10 students like Arun to discover streams, build roadmaps, upskill, and track milestones.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
